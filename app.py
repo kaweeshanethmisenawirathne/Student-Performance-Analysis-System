@@ -227,7 +227,7 @@ if not st.session_state.logged_in:
 
         if login_button:
 
-            if username == "admin" and password == "admin123":
+           if username == "admin" and password == st.secrets["ADMIN_PASSWORD"]:
 
                 st.session_state.logged_in = True
                 st.success("Login Successful!")
